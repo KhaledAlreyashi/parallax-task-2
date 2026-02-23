@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ocean Depths - Immersive Parallax</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+
+  <!-- PARALLAX LAYERS -->
+  <div class="layer gradient" data-speed="0.1"></div>
+  <div class="layer rays" data-speed="0.2"></div>
+  <div class="layer water1" data-speed="0.3"></div>
+  <div class="layer water2" data-speed="0.45"></div>
+  <div class="layer deep" data-speed="0.6"></div>
+  <div class="layer floor" data-speed="0.8"></div>
+
+  <!-- TITLE -->
+  <div class="hero-content">
+    <h1 class="title">Ocean Depths</h1>
+    <p class="subtitle">Dive Into the Silent Blue World</p>
+  </div>
+
+  <!-- Animated Elements -->
+  <div class="bubbles"></div>
+
+  <!-- Fish -->
+  <svg class="fish fish1" viewBox="0 0 100 50">
+    <polygon points="0,25 30,10 30,40" fill="#ff9f1c"/>
+    <ellipse cx="55" cy="25" rx="30" ry="18" fill="#ffbf69"/>
+  </svg>
+
+  <svg class="fish fish2" viewBox="0 0 100 50">
+    <polygon points="0,25 30,10 30,40" fill="#90e0ef"/>
+    <ellipse cx="55" cy="25" rx="30" ry="18" fill="#48cae4"/>
+  </svg>
+
+  <!-- Shark -->
+  <svg class="shark" viewBox="0 0 300 100">
+    <polygon points="0,50 80,20 200,35 250,10 280,50 250,90 200,65 80,80" fill="#adb5bd"/>
+  </svg>
+
+  <!-- Submarine -->
+  <div class="submarine">
+    <div class="sub-body"></div>
+    <div class="sub-light"></div>
+  </div>
+
+  <!-- Seaweed -->
+  <div class="seaweed"></div>
+
+</header>
+
+<!-- STORY SECTION -->
+<section class="story">
+  <h2>A Journey Beneath</h2>
+  <p>
+    As sunlight fades, pressure rises and silence dominates.
+    The deeper you scroll, the deeper you dive.
+  </p>
+</section>
+
+<!-- OCEAN LAYERS -->
+<section class="zones">
+  <h2>Ocean Zones</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Sunlight Zone</h3>
+      <p>Bright and full of life. Coral reefs and vibrant fish thrive here.</p>
+    </div>
+    <div class="card">
+      <h3>Twilight Zone</h3>
+      <p>Light fades. Mysterious species adapt to the dim environment.</p>
+    </div>
+    <div class="card">
+      <h3>Midnight Zone</h3>
+      <p>Total darkness. Bioluminescent creatures glow in silence.</p>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="stat">
+    <h3>71%</h3>
+    <p>Of Earth is Ocean</p>
+  </div>
+  <div class="stat">
+    <h3>80%</h3>
+    <p>Unexplored</p>
+  </div>
+  <div class="stat">
+    <h3>3,800m</h3>
+    <p>Average Depth</p>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <h2>Ready to Explore?</h2>
+  <button>Start Diving</button>
+</section>
+
+<section class="deep-end">
+  <div class="dark-overlay"></div>
+  <div class="glow-creatures"></div>
+
+  <div class="deep-content">
+    <h2>You’ve Reached the Abyss</h2>
+    <p>
+      No sunlight. No sound. Only pressure and glowing life forms
+      floating silently in the endless dark.
+    </p>
+  </div>
+</section>
+
+
+<script src="script.js"></script>
+</body>
+</html>
